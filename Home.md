@@ -2,7 +2,7 @@
 PureMVC is a lightweight framework for creating applications based upon the classic Model-View-Controller design meta-pattern. This is a Ruby port of the AS3 reference implementation of the Standard Version. 
 
 * [API Docs](http://darkstar.puremvc.org/content_header.html?url=http://puremvc.org/pages/docs/Ruby/standard/&desc=PureMVC%20API%20Docs:%20PureMVC%20Standard%20for%20Ruby)
-* [Discussion](http://forums.puremvc.org/index.php?board=78.0)]
+* [Discussion](http://forums.puremvc.org/index.php?board=78.0)
 * [Unit Tests](https://github.com/PureMVC/puremvc-ruby-standard-unittests/wiki)
 * [Demo: Employee Admin](https://github.com/PureMVC/puremvc-ruby-demo-wxruby-employeeadmin/wiki)
 
