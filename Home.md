@@ -7,7 +7,7 @@ PureMVC is a lightweight framework for creating applications based upon the clas
 * [Demo: Employee Admin](https://github.com/PureMVC/puremvc-ruby-demo-wxruby-employeeadmin/wiki)
 
 ## Status
-Production - [Version 1.2](https://github.com/PureMVC/puremvc-ruby-standard-framework/blob/master/version.txt)
+Production - [Version 1.0](https://github.com/PureMVC/puremvc-ruby-standard-framework/blob/master/version.txt)
 
 ## Platforms / Technologies
 * [Ruby](http://en.wikipedia.org/wiki/Ruby_(programming_language\))
