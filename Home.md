@@ -4,7 +4,7 @@ PureMVC is a lightweight framework for creating applications based upon the clas
 * [API Docs](http://darkstar.puremvc.org/content_header.html?url=http://puremvc.org/pages/docs/Ruby/standard/&desc=PureMVC%20API%20Docs:%20PureMVC%20Standard%20for%20Ruby)
 * [Discussion](http://forums.puremvc.org/index.php?board=78.0)
 * [Unit Tests](https://github.com/PureMVC/puremvc-ruby-standard-unittests/wiki)
-* [Overview Presentation](http://puremvc.tv/#P100
+* [Overview Presentation](http://puremvc.tv/#P100)
 
 ## Demos
 * [Demo: Employee Admin](https://github.com/PureMVC/puremvc-ruby-demo-wxruby-employeeadmin/wiki)
