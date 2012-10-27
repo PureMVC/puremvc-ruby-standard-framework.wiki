@@ -16,7 +16,7 @@ Production - [Version 1.0](https://github.com/PureMVC/puremvc-ruby-standard-fram
 * [Ruby](http://en.wikipedia.org/wiki/Ruby_(programming_language\))
 
 ## License
-* PureMVC Standard Framework for Ruby (Ported) - Copyright(c) 2009 Jake Dempsey 
+* PureMVC Standard Framework for Ruby (Ported) - Copyright © 2009 Jake Dempsey 
 * PureMVC - Copyright © 2006-2012 Futurescale, Inc.
 * All rights reserved.
 
